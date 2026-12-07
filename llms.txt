@@ -4,12 +4,19 @@ Micronutrients, decoded — evidence, not advice. A daily, source-linked ELI5 no
 
 ## Entry points
 - [Today](/): current daily note
-- [Note 1 — Magnesium](/weekly/2026-11-26-magnesium/): a mineral cofactor, sourced from NIH and EFSA
-- [Note 2 — Vitamin D](/weekly/2026-12-03-vitamin-d/): an organic molecule, sourced from NIH, EFSA and WHO
 - [Method](/methodology/): data sources, categories, compliance, cookies
 - [Archive](/archive/): all daily notes
 - [RSS](/rss.xml): daily feed
 - [Sitemap](/sitemap.xml): full URL map
+
+## Published chapters
+- [2026-12-07 — Iodine](/weekly/2026-12-07-iodine/): an inorganic mineral element essential for thyroid hormone synthesis
+- [2026-12-06 — Vitamin A](/weekly/2026-12-06-vitamin-a/): a fat-soluble organic vitamin supporting vision and epithelial maintenance
+- [2026-11-30 — Zinc](/weekly/2026-11-30-zinc/): an essential trace mineral cofactor for enzyme catalysis and gene expression
+- [2026-11-29 — Vitamin B12](/weekly/2026-11-29-vitamin-b12/): a cobalt-containing organic vitamin for red blood cell and nerve biology
+- [2026-11-28 — Calcium](/weekly/2026-11-28-calcium/): an essential mineral element for skeletal structure and cell signaling
+- [2026-11-27 — Vitamin C](/weekly/2026-11-27-vitamin-c/): a water-soluble organic vitamin involved in collagen and redox biology
+- [2026-11-26 — Magnesium](/weekly/2026-11-26-magnesium/): a mineral cofactor, sourced from NIH and EFSA
 
 ## Micronutrient notes
 - [Vitamin A](/notes/vitamin-a/) · [Vitamin B12](/notes/vitamin-b12/) · [Vitamin C](/notes/vitamin-c/) · [Vitamin D](/notes/vitamin-d/) · [Vitamin E](/notes/vitamin-e/) · [Vitamin K](/notes/vitamin-k/)
