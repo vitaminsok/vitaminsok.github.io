@@ -31,6 +31,11 @@ defaults:
       layout: "note"
 
 google_tag_manager: "G-TJ0Y7GCCC3"
+aads_enabled: true
+aads_unit_id: "2464774"
+infolinks_enabled: true
+infolinks_pid: 3450404
+infolinks_wsid: 0
 
 exclude:
   - Gemfile

@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081412">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description | strip_newlines | truncate: 155 }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url | relative_url }}">
@@ -62,10 +63,19 @@
 
   <main>{{ content }}</main>
 
+  {% if site.aads_enabled %}
+  <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
+    <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
+      <iframe data-aa="{{ site.aads_unit_id | default: '2464774' }}" src="//acceptable.a-ads.com/{{ site.aads_unit_id | default: '2464774' }}/?size=Adaptive"
+              style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
+    </div>
+  </aside>
+  {% endif %}
+
   <footer>
     <p class="disclaimer">Informational and educational only — not medical advice, diagnosis or treatment. We quote sources; we never prescribe a dose. No supplement sales, no partner links.</p>
     <p><a href="{{ '/methodology/' | relative_url }}#cookies">Cookies</a> · <a href="#" onclick="window.vitaCookieSettings();return false;">Cookie settings</a> · <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a> · <a href="{{ '/rss.xml' | relative_url }}">RSS</a></p>
-    <p class="family">sok.lv family: <strong>Vita</strong> — micronutrients, decoded · <a href="https://papersky.sok.lv/" rel="noopener">Paper Sky</a> — paper-only market notes · <a href="https://skychapter.sok.lv/" rel="noopener">Sky Chapter</a> — the real sky, one chapter a day</p>
+    <p class="family">sok.lv family: <strong>Vita</strong> — micronutrients, decoded · <a href="https://www.sok.lv/" rel="noopener">sok.lv</a> · <a href="https://be850.sok.lv/" rel="noopener">Book850</a> · <a href="https://eli5.sok.lv/" rel="noopener">ELI5</a> · <a href="https://papersky.sok.lv/" rel="noopener">Paper Sky</a> · <a href="https://skychapter.sok.lv/" rel="noopener">Sky Chapter</a> · <a href="https://www.sok.lv/privacy/" rel="noopener">Privacy</a></p>
   </footer>
 
   <div id="cookiebar" hidden>
@@ -95,5 +105,12 @@
     window.vitaCookieSettings = function () { bar.hidden = false; };
   })();
   </script>
+  {% if site.infolinks_enabled %}
+  <script type="text/javascript">
+  var infolinks_pid = {{ site.infolinks_pid | default: 3450404 }};
+  var infolinks_wsid = {{ site.infolinks_wsid | default: 0 }};
+  </script>
+  <script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
+  {% endif %}
 </body>
 </html>
