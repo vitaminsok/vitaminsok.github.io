@@ -61,7 +61,9 @@
     </nav>
   </header>
 
-  <main>{{ content }}</main>
+  <main>{{ content }}
+    {% include related-network.html %}
+  </main>
 
   {% if site.aads_enabled %}
   <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
@@ -75,8 +77,8 @@
   <footer>
     <p class="disclaimer">Informational and educational only — not medical advice, diagnosis or treatment. We quote sources; we never prescribe a dose. Editorial notes remain independent; optional external catalog links below are clearly marked for reference only.</p>
     {% include affiliate-footer.html %}
-    <p><a href="{{ '/methodology/' | relative_url }}#cookies">Cookies</a> · <a href="#" onclick="window.vitaCookieSettings();return false;">Cookie settings</a> · <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a> · <a href="{{ '/rss.xml' | relative_url }}">RSS</a></p>
-    <p class="family">sok.lv family: <strong>Vita</strong> — micronutrients, decoded · <a href="https://www.sok.lv/" rel="noopener">sok.lv</a> · <a href="https://be850.sok.lv/" rel="noopener">Book850</a> · <a href="https://eli5.sok.lv/" rel="noopener">ELI5</a> · <a href="https://neural.sok.lv/" rel="noopener">Neural</a> · <a href="https://arcana.sok.lv/" rel="noopener">Arcana</a> · <a href="https://papersky.sok.lv/" rel="noopener">Paper Sky</a> · <a href="https://skychapter.sok.lv/" rel="noopener">Sky Chapter</a> · <a href="https://www.sok.lv/privacy/" rel="noopener">Privacy</a></p>
+    <p>KraSer · Latvia · <a href="{{ '/methodology/' | relative_url }}#cookies">Cookies</a> · <a href="#" onclick="window.vitaCookieSettings();return false;">Cookie settings</a> · <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">Support</a></p>
+    <p class="family">sok.lv family: <strong>Vita</strong> — micronutrients, decoded · <a href="https://www.sok.lv/" rel="noopener">sok.lv</a> · <a href="https://be850.sok.lv/" rel="noopener">Book850</a> · <a href="https://eli5.sok.lv/" rel="noopener">ELI5</a> · <a href="https://neural.sok.lv/" rel="noopener">Neural</a> · <a href="https://arcana.sok.lv/" rel="noopener">Arcana</a> · <a href="https://papersky.sok.lv/" rel="noopener">Paper Sky</a> · <a href="https://skychapter.sok.lv/" rel="noopener">Sky Chapter</a> · <a href="https://www.sok.lv/live/" rel="noopener">Live</a> · <a href="https://www.sok.lv/privacy/" rel="noopener">Privacy</a></p>
   </footer>
 
   <div id="cookiebar" hidden>
