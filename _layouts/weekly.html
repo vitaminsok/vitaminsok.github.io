@@ -7,6 +7,7 @@ layout: default
   <h1>{{ page.title }}</h1>
   <p class="cold-open">{{ page.cold_open }}</p>
   {{ content }}
+  {% include kraser-videos.html %}
   <p class="disclaimer">Informational and educational only — not medical advice, diagnosis or treatment. We quote sources; we never prescribe a dose.</p>
   <p><a href="{{ '/archive/' | relative_url }}">All chapters →</a></p>
 </article>
