@@ -2,8 +2,7 @@
 layout: default
 title: Today
 ---
-{% assign now = site.time | date: "%Y-%m-%d %H:%M" %}
-{% assign eps = site.weekly | where_exp: "ep", "ep.stamp <= now" | sort: "stamp" %}
+{% assign eps = site.weekly | sort: "stamp" %}
 {% assign ep = eps.last %}
 <section class="board">
   <p class="eyebrow">VITA · {{ ep.date | date: "%B %-d, %Y" }} · daily micronutrient note</p>
