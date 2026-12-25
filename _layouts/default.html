@@ -8,6 +8,9 @@
   <meta name="description" content="{{ page.description | default: site.description | strip_newlines | truncate: 155 }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url | relative_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ site.url }}/rss.xml">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
   <meta property="og:type" content="{% if page.article %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}">
   <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | truncate: 155 }}">
@@ -116,5 +119,6 @@
   </script>
   <script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
   {% endif %}
+  <script>if('serviceWorker'in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js',{scope:'/',updateViaCache:'none'}).catch(function(){});});}</script>
 </body>
 </html>
